@@ -1,0 +1,9 @@
+{
+    "name": "popcornillion",
+    "description": "Daily movie trivia game in the browser - rarer answers, better popcorn.",
+    "authors": ["Popcornillion"],
+    "license": "MIT",
+    "targetType": "library",
+    "sourcePaths": ["src"],
+    "importPaths": ["src"]
+}
